@@ -30,3 +30,5 @@ De eerste handmatige test die we gaan doen is met onze TAB-toets. Om te kijken o
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/207c1935-2807-43fe-8af0-3eabb660dc41)
 
 Als eerste word ik van links naar rechts door de navigatiebalk geleid. Dit lijkt mij het beste wat er kan gebeuren, omdat je zo gelijk een beeld hebt wat er allemaal te vinden is op de website.
+
+Waar mijn TAB daarna heen ging zou ik niet weten. Ik raakte een beetje verdwaald en het was niet meer duidelijk waar ik nu heen TAB'te.
