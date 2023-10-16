@@ -12,7 +12,7 @@ Dit is de geautomatiseerde test. Als resultaat uit de test komt het volgende:
 
 Over het algemeen een goede score, we gaan nu alleen kijken naar de Accesibility.
 
-Met een score van 94 is de website van Restaurant de Krokodil goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". Dit is ook iets wat mij gelijk opviel toen ik aan kwam op de site. 
+Met een score van 94 is de website van _Restaurant de Krokodil_ goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". Dit is ook iets wat mij gelijk opviel toen ik aan kwam op de site. 
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/48316c7c-d1b0-4979-aa21-7cbafddbb39d)
 
