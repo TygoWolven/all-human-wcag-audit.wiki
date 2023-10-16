@@ -16,6 +16,8 @@ Met een score van 94 is de website van Restaurant de Krokodil goed onderweg. Er 
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/48316c7c-d1b0-4979-aa21-7cbafddbb39d)
 
+Het volgende aandachtspunt gaat om dat er geen beschrijving staat bij de link. Nu denk ik dat het in dit geval niet heel erg op te lossen is, omdat het gewoon het logo van het bedrijf is. Hier hoort geen tekst of iets dergelijks bij te staan in de layout  die gebruikt wordt.
+
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/f4daef62-32e8-4b4c-bf0e-351628d11359)
 
 
