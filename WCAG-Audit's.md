@@ -20,5 +20,7 @@ Het volgende aandachtspunt gaat om dat er geen beschrijving staat bij de link. N
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/f4daef62-32e8-4b4c-bf0e-351628d11359)
 
+Dit waren de enige 2 aandachtspunten die bij de website de toegankelijkheid omlaag halen, dus nu gaan we door met de handmatige test.
+
 
 ## Handmatige Audit
