@@ -24,3 +24,9 @@ Dit waren de enige 2 aandachtspunten die bij de website de toegankelijkheid omla
 
 
 ## Handmatige Audit
+
+De eerste handmatige test die we gaan doen is met onze TAB-toets. Om te kijken of we op een logische manier door de website geleid worden.
+
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/207c1935-2807-43fe-8af0-3eabb660dc41)
+
+Als eerste word ik van links naar rechts door de navigatiebalk geleid. Dit lijkt mij het beste wat er kan gebeuren, omdat je zo gelijk een beeld hebt wat er allemaal te vinden is op de website.
