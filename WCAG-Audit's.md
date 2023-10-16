@@ -6,14 +6,17 @@ Voor de website van _Restaurant De Krokodil_ ga ik 2 WCAG Audit's doen. De reden
 
 Dit is de geautomatiseerde test. Als resultaat uit de test komt het volgende:
 
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/cdbb74f3-aac5-4304-b9b6-87a9633e1e7a)
+
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/7bf3e317-d526-4e57-bffe-e6dad175f141)
 
 Over het algemeen een goede score, we gaan nu alleen kijken naar de Accesibility.
 
-Met een score van 94 is de website van Restaurant de Krokodil goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". 
+Met een score van 94 is de website van Restaurant de Krokodil goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". Dit is ook iets wat mij gelijk opviel toen ik aan kwam op de site. 
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/48316c7c-d1b0-4979-aa21-7cbafddbb39d)
 
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/f4daef62-32e8-4b4c-bf0e-351628d11359)
 
 
 ## Handmatige Audit
