@@ -1,1 +1,1 @@
-Welkom in de wiki met een WCAG Audit voor het Restaurant _"De Krokodil"._
+Welkom in de wiki met WCAG Audit's voor het _Restaurant de Krokodil._
