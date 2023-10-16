@@ -1,0 +1,1 @@
+Voor de website van _Restaurant De Krokodil_ ga ik 2 WCAG Audit's doen. Een daarvan is geautomatiseerd met Lightouse. En de andere is handmatig.
