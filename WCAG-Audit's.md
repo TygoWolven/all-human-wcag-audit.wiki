@@ -12,7 +12,7 @@ Dit is de geautomatiseerde test. Als resultaat uit de test komt het volgende:
 
 Over het algemeen een goede score, we gaan nu alleen kijken naar de Accesibility.
 
-Met een score van 94 is de website van _Restaurant de Krokodil_ goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". Dit is ook iets wat mij gelijk opviel toen ik aan kwam op de site. 
+Met een score van 94 is de website van _Restaurant de Krokodil_ goed onderweg. Er zijn wel aan paar aandachtspuntjes waardoor de site nog beter toegankelijk kan worden voor iedereen. De eerste opmerking is het contrast: "Background and foreground colors do not have a sufficient contrast ratio.". Dit is ook iets wat mij gelijk opviel toen ik aan kwam op de site. Naast het feit dat het een slechte keuze is geweest, zijn ze we 
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/48316c7c-d1b0-4979-aa21-7cbafddbb39d)
 
@@ -39,5 +39,5 @@ Waar mijn TAB daarna heen ging zou ik niet weten. Ik raakte een beetje verdwaald
 
 De tweede handmatige test heeft te maken met de visuele volgorde op de website.
 
-De visuele volgorde heeft te maken met de DOM tree (Document Object Model). Dit heeft te maken met hoe de elementen genest zijn in je code, en of je hiervoor de juiste code gebruikt. In de geteste website zie ik vrijwel alleen maar divs, divs hebben geen semantische waarde en zijn daarom niet de beste optie om te gebruiken.
+De visuele volgorde heeft te maken met de DOM tree (Document Object Model). Dit heeft te maken met hoe de elementen genest zijn in je code, en of je hiervoor de juiste code gebruikt. In de geteste website zie ik vrijwel alleen maar divs, divs hebben geen semantische waarde en zijn daarom niet de beste optie om te gebruiken. Naast het feit dat het geen goede keuze is geweest, zijn ze wel goed genest. Alles komt overeen met hoe het op de website weergegeven wordt.
 
