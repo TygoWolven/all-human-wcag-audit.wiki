@@ -39,3 +39,5 @@ Waar mijn TAB daarna heen ging zou ik niet weten. Ik raakte een beetje verdwaald
 
 De tweede handmatige test heeft te maken met de visuele volgorde op de website.
 
+De visuele volgorde heeft te maken met de DOM tree (Document Object Model). Dit heeft te maken met hoe de elementen genest zijn in je code, en of je hiervoor de juiste code gebruikt. In de geteste website zie ik vrijwel alleen maar divs, divs hebben geen semantische waarde en zijn daarom niet de beste optie om te gebruiken.
+
