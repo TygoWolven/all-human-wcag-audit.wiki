@@ -1,1 +1,1 @@
-Welkom in de wiki met [WCAG Audit's](https://github.com/TygoWolven/all-human-wcag-audit/wiki/WCAG-Audit's) voor het _Restaurant de Krokodil._
+Welkom in de wiki met [WCAG Audit's](https://github.com/TygoWolven/all-human-wcag-audit/wiki/WCAG-Audit's) voor het [_Restaurant de Krokodil._](https://dekrokodil.nl/)
