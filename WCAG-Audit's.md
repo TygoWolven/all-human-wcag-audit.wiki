@@ -51,4 +51,4 @@ Om te beginnen bij de navigatiebalk.
 
 De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1B1B1B. Dit heeft een groot contrast van 15,6:1 en is daarom geslaagd voor alle 3 de contrast testen.
 
-![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/d3e1551e-03ea-4b51-9fc0-5cd03b4563b0)
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ac769300-002b-425e-be66-2f2ae1e83205)
