@@ -22,7 +22,10 @@ Zoals uit de resultaten blijkt, is er overal een heel goed contrast aanwezig. Wa
 
 Dan gaan we nu door naar de grote teksten. Deze hebben minimaal een contrast nodig van 3,1 : 1 om door de testen te komen. Ik merk ook bij het testen dat de contrasten al veel lager liggen dan bij mijn voorgaande testen. In de onderstaande afbeelding bij het kopje "Speciale verzoeken" is het contrast 4,1 : 1. Dit gaat er mee door, kijkende naar de richtlijnen, maar het zou beter nog wat meer contrast kunnen zijn.
 
-![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ea1f145c-22ff-4e06-84a3-c968501fb805
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ea1f145c-22ff-4e06-84a3-c968501fb805)
 
-Als laatste check ga ik even langs de iconen op de website. Het meest gebruikte icoon is de volgende, met een contrast van 6.9 : 1 heeft deze net als de rest op de website, voldoende contrast voor alle testen. 
+Als laatste check ga ik even langs de iconen op de website. Het meest gebruikte icoon is de volgende, met een contrast van 6,9 : 1 heeft deze net als de rest op de website, voldoende contrast voor alle testen. 
+
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ac449c6f-b300-4650-9667-dd383db34087)
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/4803dab5-ce74-4ac3-84bf-2df456dd2fbf)
+
