@@ -47,7 +47,7 @@ Bij deze test ga ik verschillende onderdelen van de website testen op kleuren en
 
 Om te beginnen bij de navigatiebalk.
 
-![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/e4c54207-b84e-43e5-a41a-285a744d66af)
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/207c1935-2807-43fe-8af0-3eabb660dc41)
 
 De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1B1B1B. Dit heeft een groot contrast van 15,6 : 1 en is daarom geslaagd voor alle 3 de contrast testen. In de onderstaande afbeelding is het volledige overzicht van deze test te zien.
 
