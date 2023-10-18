@@ -41,4 +41,4 @@ De tweede handmatige test heeft te maken met de visuele volgorde op de website.
 
 De visuele volgorde heeft te maken met de DOM tree (Document Object Model). Dit heeft te maken met hoe de elementen genest zijn in je code, en of je hiervoor de juiste code gebruikt. In de geteste website zie ik vrijwel alleen maar divs, divs hebben geen semantische waarde en zijn daarom niet de beste optie om te gebruiken. Naast het feit dat het geen goede keuze is geweest, zijn ze wel goed genest. Alles komt overeen met hoe het op de website weergegeven wordt.
 
-Dit is het einde van de WCAG Audit op de website van _Restaurant de Krokodil._
+## Kleur en Contrast Test
