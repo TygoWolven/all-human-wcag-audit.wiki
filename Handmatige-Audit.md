@@ -1,3 +1,5 @@
+Één van de tests die ik ga doen, is een handmatige test.
+
 ## Handmatige Audit
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/513cfc1d-b205-4d63-b0a4-b40784eeb59a)
