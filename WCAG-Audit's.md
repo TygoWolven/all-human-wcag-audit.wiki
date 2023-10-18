@@ -42,3 +42,13 @@ De tweede handmatige test heeft te maken met de visuele volgorde op de website.
 De visuele volgorde heeft te maken met de DOM tree (Document Object Model). Dit heeft te maken met hoe de elementen genest zijn in je code, en of je hiervoor de juiste code gebruikt. In de geteste website zie ik vrijwel alleen maar divs, divs hebben geen semantische waarde en zijn daarom niet de beste optie om te gebruiken. Naast het feit dat het geen goede keuze is geweest, zijn ze wel goed genest. Alles komt overeen met hoe het op de website weergegeven wordt.
 
 ## Kleur en Contrast Test
+
+Bij deze test ga ik verschillende onderdelen van de website testen op kleuren en contrast. Dit ga ik doen aan de hand van de _Colour Contrast Analyser (CCA)_ software. Deze software test op 3 contrastvlakken, op A, AA en AAA. Hoe meer A's er door de test komen, hoe beter je contrast is van de website. 
+
+Om te beginnen bij de navigatiebalk.
+
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/e4c54207-b84e-43e5-a41a-285a744d66af)
+
+De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1B1B1B. Dit heeft een groot contrast van 15,6:1 en is daarom geslaagd voor alle 3 de contrast testen.
+
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/d3e1551e-03ea-4b51-9fc0-5cd03b4563b0)
