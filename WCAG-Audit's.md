@@ -53,8 +53,14 @@ De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ac769300-002b-425e-be66-2f2ae1e83205)
 
-Bij deze website staat alle normale tekst, boven afbeeldingen die vrij donker zijn en een blur hebben. Hierdoor zijn ze beter leesbaar dan zonder blur, maar kan het contrast heel erg verschillen per regel. Ik heb op een aantal plekken van de achterliggende afbeeldingen de kleur gepakt om te testen, en dit zijn de contrast resultaten:
+Bij deze website staat alle normale tekst, boven afbeeldingen die vrij donker zijn en een blur hebben. Hierdoor zijn ze beter leesbaar dan zonder blur, maar kan het contrast heel erg verschillen per regel. Voor een goed contrast voor normale tekst moet er minimaal 4,5 : 1 uit de test komen. Ik heb op een aantal plekken van de achterliggende afbeeldingen de kleur gepakt om te testen, en dit zijn de contrast resultaten:
+
 - 13,2 : 1
 - 11,8 : 1
 - 16,4 : 1
+
 Zoals uit de resultaten blijkt, is er overal een heel goed contrast aanwezig. Waardoor alle tekst toegankelijk is voor vrijwel iedereen.
+
+Dan gaan we nu door naar de grote teksten. Deze hebben minimaal een contrast nodig van 3,1 : 1 om door de testen te komen. Ik merk ook bij het testen dat de contrasten al veel lager liggen dan bij mijn voorgaande testen. In de onderstaande afbeelding bij het kopje "Speciale verzoeken" is het contrast 4,1 : 1. Dit gaat er mee door, kijkende naar de richtlijnen, maar het zou beter nog wat meer contrast kunnen zijn.
+
+![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ea1f145c-22ff-4e06-84a3-c968501fb805)
