@@ -49,6 +49,12 @@ Om te beginnen bij de navigatiebalk.
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/e4c54207-b84e-43e5-a41a-285a744d66af)
 
-De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1B1B1B. Dit heeft een groot contrast van 15,6:1 en is daarom geslaagd voor alle 3 de contrast testen. In de onderstaande afbeelding is het volledige overzicht van deze test te zien.
+De tekstkleur heeft HEX: #F8F3EF. Deze tekst staat op de achtergrondkleur HEX: 1B1B1B. Dit heeft een groot contrast van 15,6 : 1 en is daarom geslaagd voor alle 3 de contrast testen. In de onderstaande afbeelding is het volledige overzicht van deze test te zien.
 
 ![image](https://github.com/TygoWolven/all-human-wcag-audit/assets/144010858/ac769300-002b-425e-be66-2f2ae1e83205)
+
+Bij deze website staat alle normale tekst, boven afbeeldingen die vrij donker zijn en een blur hebben. Hierdoor zijn ze beter leesbaar dan zonder blur, maar kan het contrast heel erg verschillen per regel. Ik heb op een aantal plekken van de achterliggende afbeeldingen de kleur gepakt om te testen, en dit zijn de contrast resultaten:
+- 13,2 : 1
+- 11,8 : 1
+- 16,4 : 1
+Zoals uit de resultaten blijkt, is er overal een heel goed contrast aanwezig. Waardoor alle tekst toegankelijk is voor vrijwel iedereen.
